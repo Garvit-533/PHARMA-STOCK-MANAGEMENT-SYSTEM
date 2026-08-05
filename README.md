@@ -44,10 +44,25 @@ It was developed as a first-year academic project to strengthen skills in:
 PHARMA-STOCK-MANAGEMENT-SYSTEM/
 ├── CODE.cpp        # Main program source code
 ├── README.md       # Project documentation
-├── stock.txt       # File storing inventory records
+├── stock.txt       # Sample inventory data used for demonstration
 ├── .gitignore      # Git ignore file
 └── .vscode/        # Optional editor settings
 ```
+
+## 🧪 Sample Data
+
+The project includes a sample `stock.txt` file with example medicine records so the system can be tested immediately after running the program.
+
+Example entries:
+
+```text
+3
+101 Paracetamol 50 12 600 2024-01-10 2026-01-10
+102 Amoxicillin 30 45 1350 2024-02-15 2027-02-15
+103 CoughSyrup 20 28 560 2023-11-05 2025-11-05
+```
+
+This helps demonstrate how inventory data is stored and displayed in the program.
 
 ## 🔐 Default Admin Login
 
