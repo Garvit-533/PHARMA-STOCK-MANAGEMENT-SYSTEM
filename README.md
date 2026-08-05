@@ -95,10 +95,6 @@ pharma.exe
 
 4. Log in with the admin credentials and use the menu.
 
-## 🖼️ Screenshots
-
-> Add screenshots here of the login screen, menu, and stock management interface.
-
 ## 📌 Use Cases
 
 This system is useful for:
