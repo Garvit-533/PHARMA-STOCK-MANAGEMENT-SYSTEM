@@ -19,6 +19,34 @@ The following diagram illustrates the complete workflow of the Pharma Stock Mana
 ![Workflow Diagram](architecture/workflow-diagram.png)
 
 ---
+## 🔐 Default Admin Login
+
+```text
+Username: GARVIT
+Password: 1234
+```
+
+## ▶️ How to Run
+
+### Prerequisites
+
+- C++ compiler such as Dev C++, Code::Blocks, or MinGW
+- Windows OS
+
+### Steps
+
+1. Open the project in your C++ IDE or terminal.
+2. Compile the source file:
+
+```bash
+g++ CODE.cpp -o pharma
+```
+
+3. Run the executable:
+
+```bash
+pharma.exe
+```
 
 ## 📸 Screenshots
 
