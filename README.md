@@ -1,141 +1,93 @@
-# 💊 Pharma Stock Management System
+## 📊 Project Information
 
-A practical C++ project built for managing medicine stock in a pharmacy or medical store.
+| Property | Details |
+|----------|---------|
+| **Project Name** | Pharma Stock Management System |
+| **Language** | C++ |
+| **Project Type** | Console Application |
+| **Platform** | Windows |
+| **Development Approach** | Object-Oriented Programming (OOP) |
+| **Data Storage** | File Handling (`fstream`) |
+| **Status** | ✅ Completed |
 
-[![C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B)](https://isocpp.org/)
-[![Windows](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows)](https://www.microsoft.com/windows)
-[![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)](https://github.com)
+---
 
-## ✨ Project Overview
+## 🏗️ System Workflow
 
-This project is a console-based pharmacy inventory system designed to simplify medicine management. It helps administrators maintain stock records efficiently by allowing them to add, update, search, and delete medicines while keeping the information saved in a file.
+The following diagram illustrates the complete workflow of the Pharma Stock Management System, from administrator authentication to inventory management and persistent file storage.
 
-It was developed as a first-year academic project to strengthen skills in:
+![Workflow Diagram](architecture/workflow-diagram.png)
 
-- C++ programming
+---
+
+## 📸 Screenshots
+
+### Login Screen
+
+![Login](screenshots/login.png)
+
+### Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+### View Medicines
+
+![View Medicines](screenshots/view.png)
+
+### Search Medicine
+
+![Search Medicine](screenshots/search.png)
+
+---
+
+## 💼 Skills Demonstrated
+
+- C++
 - Object-Oriented Programming (OOP)
-- File handling
-- Input validation
-- Problem-solving
-- Real-world software design
+- File Handling (`fstream`)
+- CRUD Operations
+- Inventory Management
+- Authentication
+- Input Validation
+- Date Validation
+- Console Application Development
+- Menu-Driven Programming
+- Problem Solving
+- Data Persistence
+- Software Design Principles
 
-## 🧩 Features
+---
 
-- Secure admin login
-- Add new medicines to stock
-- View all available medicine records
-- Update medicine quantity and total price
-- Search medicines by ID or name
-- Delete medicine entries from inventory
-- File-based storage for persistent data
-- Manufacturing and expiry date validation
-- User-friendly menu-driven interface
+## 📚 What I Learned
 
-## 🛠️ Tech Stack
+Developing this project helped me strengthen my programming fundamentals while applying them to a real-world scenario. Through this project, I gained practical experience in:
 
-- Language: C++
-- Platform: Windows
-- Concepts: OOP, file I/O, validation, menu-driven console app
-- Libraries: iostream, fstream, string, iomanip, conio.h, windows.h
+- Designing applications using Object-Oriented Programming (OOP)
+- Building a complete CRUD-based inventory management system
+- Implementing persistent data storage using C++ file handling (`fstream`)
+- Performing input validation and manufacturing/expiry date validation
+- Developing a secure administrator login system
+- Organizing code into reusable and maintainable modules
+- Creating structured console-based user interfaces
+- Improving debugging, logical thinking, and problem-solving skills
+- Understanding how software can automate day-to-day business operations
 
-## 📁 Project Structure
+---
 
-```text
-PHARMA-STOCK-MANAGEMENT-SYSTEM/
-├── CODE.cpp        # Main program source code
-├── README.md       # Project documentation
-├── stock.txt       # Sample inventory data used for demonstration
-├── .gitignore      # Git ignore file
-└── .vscode/        # Optional editor settings
-```
+## 🌟 Project Highlights
 
-## 🧪 Sample Data
+- ✔ Secure Administrator Authentication
+- ✔ Complete CRUD Functionality
+- ✔ Persistent File Storage using `fstream`
+- ✔ Manufacturing & Expiry Date Validation
+- ✔ Search Medicines by ID or Name
+- ✔ Automatic Stock Value Calculation
+- ✔ User-Friendly Menu-Driven Interface
+- ✔ Modular Class-Based Architecture
+- ✔ Real-World Pharmacy Inventory Management Workflow
 
-The project includes a sample `stock.txt` file with example medicine records so the system can be tested immediately after running the program.
+---
 
-Example entries:
+## 📖 About
 
-```text
-3
-101 Paracetamol 50 12 600 2024-01-10 2026-01-10
-102 Amoxicillin 30 45 1350 2024-02-15 2027-02-15
-103 CoughSyrup 20 28 560 2023-11-05 2025-11-05
-```
-
-This helps demonstrate how inventory data is stored and displayed in the program.
-
-## 🔐 Default Admin Login
-
-```text
-Username: GARVIT
-Password: 1234
-```
-
-## ▶️ How to Run
-
-### Prerequisites
-
-- C++ compiler such as Dev C++, Code::Blocks, or MinGW
-- Windows OS
-
-### Steps
-
-1. Open the project in your C++ IDE or terminal.
-2. Compile the source file:
-
-```bash
-g++ CODE.cpp -o pharma
-```
-
-3. Run the executable:
-
-```bash
-pharma.exe
-```
-
-4. Log in with the admin credentials and use the menu.
-
-## 📌 Use Cases
-
-This system is useful for:
-
-- Pharmacy stores
-- Medical shops
-- Medicine inventory tracking
-- Small-scale stock management systems
-- Beginner software development and C++ learning projects
-
-## 🚀 Future Improvements
-
-This project can be enhanced with:
-
-- Sales and billing module
-- Expiry-date alerts
-- Low-stock notification system
-- Customer history tracking
-- Admin management panel
-- Database integration
-- GUI-based interface
-- Reports and analytics
-
-## 🌟 Highlights
-
-This project demonstrates:
-
-- clean modular programming
-- class-based design
-- practical record management
-- validation and security basics
-- persistence using file storage
-
-## 📜 License
-
-This project is intended for educational and learning purposes.
-
-## 👨‍💻 Author
-
-Developed as a first-year project to strengthen understanding of software engineering and C++ application development.
-
-## ✅ Conclusion
-
-The Pharma Stock Management System is a valuable beginner-level project that applies real-world inventory concepts in a simple and effective way. It showcases the use of C++ for solving practical problems and serves as a strong foundation for future software projects.
+The **Pharma Stock Management System** was developed as an academic project to apply core software engineering concepts in a practical environment. It demonstrates the implementation of Object-Oriented Programming, file handling, input validation, authentication, and modular software design to build a reliable inventory management application. This project reflects my ability to develop structured, maintainable software while solving real-world business problems through programming.
